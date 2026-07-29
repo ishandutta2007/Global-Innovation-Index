@@ -47,6 +47,7 @@ ax2.invert_yaxis() # Lower rank is better
 ax2.legend()
 ax2.grid(True, alpha=0.3)
 
-plt.tight_layout()
+plt.tight_layout(h_pad=3.0)
 plt.savefig('china_india_gii.png', dpi=300)
+plt.show()
 print("Plot saved to china_india_gii.png")
