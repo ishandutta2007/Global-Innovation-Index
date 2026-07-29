@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Global Innovation Index Banner">
+</p>
+
 # Global-Innovation-Index
 
 This repository contains data and visualizations related to the Global Innovation Index (GII).

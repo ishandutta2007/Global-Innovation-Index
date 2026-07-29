@@ -1,0 +1,26 @@
+<svg width="800" height="200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e3c72;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2a5298;stop-opacity:1" />
+    </linearGradient>
+    <style>
+      .title { font: bold 48px sans-serif; fill: white; }
+      .subtitle { font: 24px sans-serif; fill: #d1d5db; }
+      .circle { animation: pulse 3s infinite alternate; }
+      @keyframes pulse {
+        0% { transform: scale(1); opacity: 0.8; }
+        100% { transform: scale(1.1); opacity: 0.4; }
+      }
+    </style>
+  </defs>
+  
+  <rect width="800" height="200" fill="url(#grad1)" rx="15" ry="15"/>
+  
+  <!-- Dynamic elements -->
+  <circle cx="100" cy="100" r="40" fill="#ffffff" class="circle" style="transform-origin: 100px 100px;"/>
+  <circle cx="700" cy="100" r="60" fill="#ffffff" class="circle" style="transform-origin: 700px 100px; animation-delay: 1s;"/>
+  
+  <text x="400" y="100" text-anchor="middle" class="title">Global Innovation Index</text>
+  <text x="400" y="140" text-anchor="middle" class="subtitle">Data &amp; Visualizations</text>
+</svg>
