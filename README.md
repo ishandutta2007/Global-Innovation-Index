@@ -4,7 +4,7 @@
 
 🚀 # Global-Innovation-Index 🌍
 
-This repository contains data and visualizations related to the Global Innovation Index (GII).
+This repository contains comprehensive data, insights, and visualizations related to the **Global Innovation Index (GII)**. Explore how different countries perform in various innovation metrics, with a detailed comparative analysis focusing on the economic and innovative growth of China and India.
 
 📈 ## China and India GII Comparison (2011-2024)
 
